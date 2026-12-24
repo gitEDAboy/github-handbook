@@ -13,6 +13,8 @@ Every command is the same on Windows, Linux and macOS.
 
 ---
 
+> ⚡ **In a hurry?** The [one-page cheat sheet](CHEATSHEET.md) has the commands you use every day.
+
 ## What this is
 
 Git manages local version history and remote synchronization. The GitHub CLI (`gh`) manages GitHub features such as pull requests, issues, repositories, workflows and access. This handbook lists **345 commands in 16 categories**, each with a plain explanation of what it does and why it helps.
@@ -88,6 +90,7 @@ gh pr create
 ```text
 github-handbook/
 ├── README.md
+├── CHEATSHEET.md
 ├── SAFETY.md
 ├── PUBLISH.md
 ├── LICENSE
@@ -147,7 +150,7 @@ For any command you don't recognise, run `git help COMMAND` or `gh COMMAND --hel
 
 <div align="center">
 
-**Before a destructive command, read [SAFETY.md](SAFETY.md).**
+**New here? Start with the [one-page CHEATSHEET](CHEATSHEET.md). Before a destructive command, read [SAFETY.md](SAFETY.md).**
 
 <sub>Deepak Nair's GitHub Handbook · MIT License</sub>
 
