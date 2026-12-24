@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Deepak Nair's GitHub Handbook">
+  <rect width="1200" height="260" rx="14" fill="#0A0A0A"/>
+  <rect width="1200" height="38" rx="14" fill="#1A1A1A"/><rect y="24" width="1200" height="14" fill="#1A1A1A"/>
+  <circle cx="28" cy="19" r="6" fill="#E8730C"/><circle cx="50" cy="19" r="6" fill="#777777"/><circle cx="72" cy="19" r="6" fill="#DDDDDD"/>
+  <text x="1176" y="24" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="14" fill="#9A9A9A">Windows · Linux · macOS</text>
+  <text x="40" y="112" font-family="Menlo,Consolas,monospace" font-size="22" font-weight="700" fill="#E8730C">$</text>
+  <text x="68" y="112" font-family="Menlo,Consolas,monospace" font-size="22" fill="#FFFFFF">git-handbook --about</text>
+  <text x="40" y="172" font-family="Menlo,Consolas,monospace" font-size="54" font-weight="700" fill="#FFFFFF">Deepak Nair's GitHub Handbook</text>
+  <text x="40" y="216" font-family="Menlo,Consolas,monospace" font-size="22" fill="#E8730C">345 commands  ·  16 categories  ·  Git + GitHub CLI</text>
+</svg>
